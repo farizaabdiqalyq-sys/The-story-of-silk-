@@ -1,0 +1,1046 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 1 — The Story of Silk | Interactive IELTS Worksheet</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            silk: {
+              cream: '#FAF7F2',
+              sand: '#F2ECE1',
+              border: '#E5DCCB',
+              burgundy: '#6B1D2F',
+              burgundyLight: '#8C2940',
+              indigo: '#1E2A4A',
+              indigoLight: '#2E406E',
+              gold: '#C59B27',
+              goldLight: '#F6EED9',
+              ink: '#24201E',
+              muted: '#665E57'
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            serif: ['Playfair Display', 'Georgia', 'serif']
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Smooth scrolling and subtle silk texture feel */
+    html {
+      scroll-behavior: smooth;
+      background-color: #FAF7F2;
+      color: #24201E;
+    }
+    .silk-card {
+      background: #FFFFFF;
+      border: 1px solid #E5DCCB;
+      box-shadow: 0 4px 20px -2px rgba(36, 32, 30, 0.04);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .silk-gradient-header {
+      background: linear-gradient(135deg, #1E2A4A 0%, #3A1F38 55%, #6B1D2F 100%);
+    }
+    .fade-in {
+      animation: fadeIn 0.3s ease-in-out;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAF7F2;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #D5C8B4;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #C59B27;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-silk-goldLight selection:text-silk-burgundy pb-20">
+
+  <!-- Sticky Top Navigation & Progress Tracker -->
+  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-silk-border shadow-sm">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 py-3">
+      <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2">
+        <div class="flex items-center gap-2.5">
+          <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-silk-burgundy text-white font-serif font-bold text-sm shadow-sm">
+            S
+          </span>
+          <div>
+            <h1 class="text-sm sm:text-base font-bold text-silk-indigo leading-tight">Lesson 1 — The Story of Silk</h1>
+            <p class="text-xs text-silk-muted hidden sm:block">IELTS Reading &amp; Speaking Interactive Module</p>
+          </div>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="flex items-center gap-3 w-full sm:w-64">
+          <div class="flex-1 bg-silk-sand h-2.5 rounded-full overflow-hidden border border-silk-border">
+            <div id="global-progress-bar" class="bg-gradient-to-r from-silk-gold to-silk-burgundy h-full rounded-full transition-all duration-500" style="width: 0%;"></div>
+          </div>
+          <span id="global-progress-text" class="text-xs font-semibold text-silk-indigo whitespace-nowrap">0% Done</span>
+        </div>
+      </div>
+
+      <!-- Quick Section Jump Links -->
+      <nav class="flex items-center gap-1.5 sm:gap-2 overflow-x-auto pt-2.5 pb-0.5 text-xs font-medium no-scrollbar">
+        <a href="#section-a" class="px-3 py-1.5 rounded-full bg-silk-cream hover:bg-silk-goldLight text-silk-indigo border border-silk-border transition whitespace-nowrap">A. Predict &amp; Connect</a>
+        <a href="#section-b" class="px-3 py-1.5 rounded-full bg-silk-cream hover:bg-silk-goldLight text-silk-indigo border border-silk-border transition whitespace-nowrap">B. Map Passage</a>
+        <a href="#section-e" class="px-3 py-1.5 rounded-full bg-silk-cream hover:bg-silk-goldLight text-silk-indigo border border-silk-border transition whitespace-nowrap">E. Vocabulary Detective</a>
+        <a href="#section-f" class="px-3 py-1.5 rounded-full bg-silk-cream hover:bg-silk-goldLight text-silk-indigo border border-silk-border transition whitespace-nowrap">F. Speaking Bridge</a>
+        <a href="#section-g" class="px-3 py-1.5 rounded-full bg-silk-cream hover:bg-silk-goldLight text-silk-indigo border border-silk-border transition whitespace-nowrap">G. Exit Ticket</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Banner -->
+  <div class="silk-gradient-header text-white py-10 sm:py-14 px-4 sm:px-6 mb-8 shadow-md">
+    <div class="max-w-5xl mx-auto">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/20 text-silk-goldLight text-xs font-semibold tracking-wider uppercase mb-4">
+        <span>IELTS Academic Preparation</span>
+        <span>•</span>
+        <span>Interactive Worksheet</span>
+      </div>
+      <h1 class="font-serif text-3xl sm:text-5xl font-bold tracking-tight mb-4 text-white">
+        Lesson 1 — The Story of Silk
+      </h1>
+      <p class="text-sm sm:text-base text-silk-cream/90 max-w-3xl leading-relaxed bg-white/10 backdrop-blur-sm p-4 rounded-xl border border-white/15">
+        <strong class="text-silk-goldLight">Reading focus:</strong> note completion (ONE WORD ONLY) and TRUE / FALSE / NOT GIVEN. <br class="hidden sm:inline">
+        <strong class="text-silk-goldLight">Speaking focus:</strong> how trade, technology and consumer demand shape societies.
+      </p>
+    </div>
+  </div>
+
+  <!-- Main Content Container -->
+  <main class="max-w-5xl mx-auto px-4 sm:px-6 space-y-10">
+
+    <!-- =================================================================== -->
+    <!-- SECTION A: BEFORE READING — PREDICT & CONNECT                       -->
+    <!-- =================================================================== -->
+    <section id="section-a" class="silk-card rounded-2xl p-6 sm:p-8 scroll-mt-28">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-silk-border pb-4 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-silk-burgundy">Section A • Pre-Reading</span>
+          <h2 class="font-serif text-2xl font-bold text-silk-indigo mt-0.5">Before Reading: Predict and Connect</h2>
+        </div>
+        <span id="sec-a-badge" class="self-start sm:self-auto px-3 py-1 rounded-full text-xs font-semibold bg-silk-sand text-silk-muted">
+          Not Checked
+        </span>
+      </div>
+
+      <p class="text-sm text-silk-muted mb-6">
+        <strong>Task 2:</strong> Predict the meaning of these key terms from the topic. Match each word on the left to its correct definition on the right, then check your answers.
+      </p>
+
+      <!-- Matching Rows -->
+      <div id="matching-container" class="space-y-3">
+        <!-- Populated dynamically by JS -->
+      </div>
+
+      <!-- Feedback Banner -->
+      <div id="sec-a-feedback" class="hidden mt-5 p-4 rounded-xl text-sm font-medium"></div>
+
+      <!-- Controls -->
+      <div class="mt-6 flex flex-wrap items-center gap-3">
+        <button type="button" onclick="checkSectionA()" class="px-5 py-2.5 rounded-xl bg-silk-burgundy hover:bg-silk-burgundyLight text-white font-semibold text-sm shadow-sm transition cursor-pointer">
+          Check Answers
+        </button>
+        <button type="button" onclick="resetSectionA()" class="px-5 py-2.5 rounded-xl bg-silk-sand hover:bg-silk-border text-silk-ink font-semibold text-sm transition cursor-pointer">
+          Reset
+        </button>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION B: FIRST READING — MAP THE PASSAGE                          -->
+    <!-- =================================================================== -->
+    <section id="section-b" class="silk-card rounded-2xl p-6 sm:p-8 scroll-mt-28">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 border-b border-silk-border pb-5 mb-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-silk-burgundy">Section B • Skimming Practice</span>
+          <h2 class="font-serif text-2xl font-bold text-silk-indigo mt-0.5">First Reading: Map the Passage</h2>
+          <p class="text-sm text-silk-muted mt-1">Read quickly for <strong>2 minutes</strong>. Write a <strong>3–6 word heading</strong> for each stage of the passage.</p>
+        </div>
+
+        <!-- 2-Minute Skimming Timer -->
+        <div class="bg-silk-cream border border-silk-border rounded-2xl p-3.5 flex items-center gap-4 self-start md:self-auto shadow-inner">
+          <div class="text-center min-w-[76px]">
+            <div class="text-[10px] uppercase tracking-wider font-bold text-silk-muted">Skim Timer</div>
+            <div id="skim-timer-display" class="text-2xl font-mono font-bold text-silk-indigo">02:00</div>
+          </div>
+          <div class="flex items-center gap-1.5">
+            <button type="button" id="skim-start-btn" onclick="toggleSkimTimer()" class="px-3 py-2 rounded-xl bg-silk-indigo hover:bg-silk-indigoLight text-white text-xs font-semibold transition cursor-pointer">
+              Start
+            </button>
+            <button type="button" onclick="resetSkimTimer()" class="px-3 py-2 rounded-xl bg-white hover:bg-silk-sand text-silk-ink border border-silk-border text-xs font-semibold transition cursor-pointer">
+              Reset
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5 Heading Inputs -->
+      <div id="headings-container" class="space-y-4">
+        <!-- Generated via JS -->
+      </div>
+
+      <!-- Toggle Sample Headings -->
+      <div class="mt-6 pt-4 border-t border-silk-border flex flex-wrap items-center justify-between gap-3">
+        <button type="button" onclick="toggleSampleHeadings()" id="toggle-samples-btn" class="px-4 py-2.5 rounded-xl bg-silk-goldLight hover:bg-silk-gold/25 text-silk-burgundy border border-silk-gold/40 font-semibold text-sm transition cursor-pointer">
+          Show Sample Headings
+        </button>
+        <span class="text-xs text-silk-muted">Aim for concise noun phrases (3–6 words) capturing the main idea.</span>
+      </div>
+
+      <div id="sample-headings-box" class="hidden mt-4 p-5 rounded-xl bg-silk-cream border border-silk-gold/50 fade-in">
+        <h3 class="text-sm font-bold text-silk-indigo mb-2.5">Model Sample Headings (3–6 words):</h3>
+        <ul class="space-y-1.5 text-sm text-silk-ink list-disc list-inside">
+          <li><strong>Stage 1:</strong> Ancient Chinese origins of silk production <span class="text-xs text-silk-muted">(6 words)</span></li>
+          <li><strong>Stage 2:</strong> Silk as a royal status symbol <span class="text-xs text-silk-muted">(6 words)</span></li>
+          <li><strong>Stage 3:</strong> Expansion of the overland Silk Road <span class="text-xs text-silk-muted">(6 words)</span></li>
+          <li><strong>Stage 4:</strong> Arrival of silk weaving in Europe <span class="text-xs text-silk-muted">(6 words)</span></li>
+          <li><strong>Stage 5:</strong> Modern synthetic competition and industry revival <span class="text-xs text-silk-muted">(6 words)</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION E: VOCABULARY DETECTIVE                                     -->
+    <!-- =================================================================== -->
+    <section id="section-e" class="silk-card rounded-2xl p-6 sm:p-8 scroll-mt-28">
+      <div class="border-b border-silk-border pb-4 mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-silk-burgundy">Section E • Lexical Inference</span>
+        <h2 class="font-serif text-2xl font-bold text-silk-indigo mt-0.5">Vocabulary Detective</h2>
+        <p class="text-sm text-silk-muted mt-1">Use surrounding context to infer the meaning of each underlined target word or phrase, then verify with the model answer.</p>
+      </div>
+
+      <!-- 6 Context Inference Cards -->
+      <div id="vocab-detective-container" class="grid grid-cols-1 md:grid-cols-2 gap-5 mb-8">
+        <!-- Populated by JS -->
+      </div>
+
+      <!-- Collocation Builder Sub-section -->
+      <div class="bg-silk-cream rounded-2xl p-5 sm:p-6 border border-silk-border">
+        <div class="flex items-center gap-2 mb-2">
+          <span class="px-2.5 py-0.5 rounded-md bg-silk-indigo text-white text-xs font-bold">Word Partnerships</span>
+          <h3 class="font-serif text-xl font-bold text-silk-indigo">Collocation Builder</h3>
+        </div>
+        <p class="text-sm text-silk-muted mb-5">
+          Build useful academic collocations from the passage. Type your completion or click a suggestion chip to fill each blank.
+        </p>
+
+        <div id="collocations-container" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Original Sentence Box -->
+        <div class="bg-white p-4 rounded-xl border border-silk-border">
+          <label for="collocation-sentence" class="block text-sm font-semibold text-silk-indigo mb-1.5">
+            Original Sentence Challenge:
+          </label>
+          <p class="text-xs text-silk-muted mb-2.5">Write one original sentence using at least <strong>two</strong> of the collocations you built above.</p>
+          <textarea id="collocation-sentence" rows="2" oninput="updateProgress()" placeholder="e.g., Controlling the lucrative trade route allowed merchants to export raw silk across continents..." class="w-full rounded-xl border border-silk-border bg-silk-cream/50 px-3.5 py-2.5 text-sm text-silk-ink focus:outline-none focus:ring-2 focus:ring-silk-gold focus:bg-white transition"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION F: SPEAKING BRIDGE (IELTS SPEAKING PART 3)                  -->
+    <!-- =================================================================== -->
+    <section id="section-f" class="silk-card rounded-2xl p-6 sm:p-8 scroll-mt-28">
+      <div class="border-b border-silk-border pb-4 mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-silk-burgundy">Section F • IELTS Speaking Part 3</span>
+        <h2 class="font-serif text-2xl font-bold text-silk-indigo mt-0.5">Speaking Bridge</h2>
+        <p class="text-sm text-silk-muted mt-1">Prepare evidence-backed arguments using target vocabulary, then practice a 45–60 second Part 3 response.</p>
+      </div>
+
+      <!-- Step 1: Preparation Checklist -->
+      <div class="bg-silk-cream rounded-2xl p-5 sm:p-6 border border-silk-border mb-7">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-3">
+          <h3 class="font-bold text-base text-silk-indigo">1. Preparation: Target Vocabulary &amp; Text Evidence</h3>
+          <span id="target-word-counter" class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-silk-sand text-silk-muted">
+            0 / 3 Target Words Selected
+          </span>
+        </div>
+        <p class="text-xs text-silk-muted mb-3">Click to select <strong>at least 3 target words</strong> you plan to use in your answer:</p>
+
+        <!-- Target Word Badges -->
+        <div id="target-words-list" class="flex flex-wrap gap-2 mb-5">
+          <!-- Populated by JS -->
+        </div>
+
+        <!-- Two Ideas + Evidence -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <div class="bg-white p-4 rounded-xl border border-silk-border">
+            <label class="block text-xs font-bold uppercase tracking-wider text-silk-burgundy mb-1.5">Idea 1 &amp; Text Evidence</label>
+            <textarea id="prep-idea-1" rows="2" oninput="updateProgress()" placeholder="Main point + supporting evidence from the silk passage..." class="w-full rounded-lg border border-silk-border bg-silk-cream/40 p-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-silk-gold focus:bg-white"></textarea>
+          </div>
+          <div class="bg-white p-4 rounded-xl border border-silk-border">
+            <label class="block text-xs font-bold uppercase tracking-wider text-silk-burgundy mb-1.5">Idea 2 &amp; Text Evidence</label>
+            <textarea id="prep-idea-2" rows="2" oninput="updateProgress()" placeholder="Second point + supporting evidence from the silk passage..." class="w-full rounded-lg border border-silk-border bg-silk-cream/40 p-2.5 text-sm focus:outline-none focus:ring-2 focus:ring-silk-gold focus:bg-white"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <!-- Step 2: Pair Discussion Cards -->
+      <div class="mb-7">
+        <h3 class="font-bold text-base text-silk-indigo mb-3">2. Pair Discussion Prompts — IELTS Speaking Part 3 Style</h3>
+        <div id="discussion-cards-container" class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+
+      <!-- Step 3: 45-60 Second Speaking Timer & Peer Feedback -->
+      <div class="bg-silk-indigo text-white rounded-2xl p-5 sm:p-6 shadow-md">
+        <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-5 pb-5 border-b border-white/15">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-silk-goldLight">3. Timed Speaking Task</span>
+            <h3 class="font-serif text-xl font-bold mt-0.5">45–60 Second Response Simulator</h3>
+            <p class="text-xs text-silk-cream/80 mt-1 max-w-xl">
+              <strong>Student A:</strong> Answer one question for 45–60 seconds. Aim to finish inside the <span class="text-emerald-300 font-semibold">Green Target Zone (45s–60s)</span>.
+            </p>
+          </div>
+
+          <!-- Color-Coded Speaking Timer -->
+          <div class="flex items-center gap-3 bg-white/10 p-3.5 rounded-2xl border border-white/15 self-start lg:self-auto">
+            <div class="text-center min-w-[95px]">
+              <div id="speaking-zone-label" class="text-[10px] font-bold uppercase tracking-wider text-silk-goldLight">Ready</div>
+              <div id="speaking-timer-display" class="text-3xl font-mono font-bold text-white">00:00</div>
+            </div>
+            <div class="flex flex-col sm:flex-row gap-1.5">
+              <button type="button" id="speaking-start-btn" onclick="toggleSpeakingTimer()" class="px-3.5 py-2 rounded-xl bg-silk-gold hover:bg-amber-500 text-silk-indigo font-bold text-xs transition cursor-pointer">
+                Start
+              </button>
+              <button type="button" onclick="resetSpeakingTimer()" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white font-semibold text-xs transition cursor-pointer">
+                Reset
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Student B Peer Feedback Tracker -->
+        <div class="pt-5">
+          <h4 class="text-sm font-bold text-silk-goldLight mb-3">Student B — Active Listening &amp; Peer Notes (Switch roles after speaking):</h4>
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-3.5">
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+              <label for="peer-reason" class="block text-xs font-semibold text-silk-cream mb-1.5">(a) One clear reason given:</label>
+              <input type="text" id="peer-reason" oninput="updateProgress()" placeholder="Note speaker's main reason..." class="w-full rounded-lg bg-white/95 text-silk-ink px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-silk-gold">
+            </div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+              <label for="peer-example" class="block text-xs font-semibold text-silk-cream mb-1.5">(b) One example / text reference:</label>
+              <input type="text" id="peer-example" oninput="updateProgress()" placeholder="Note example or silk reference..." class="w-full rounded-lg bg-white/95 text-silk-ink px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-silk-gold">
+            </div>
+            <div class="bg-white/10 rounded-xl p-3.5 border border-white/15">
+              <label for="peer-vocab" class="block text-xs font-semibold text-silk-cream mb-1.5">(c) One useful vocabulary item:</label>
+              <input type="text" id="peer-vocab" oninput="updateProgress()" placeholder="Note strong word/collocation..." class="w-full rounded-lg bg-white/95 text-silk-ink px-3 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-silk-gold">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================== -->
+    <!-- SECTION G: EXIT TICKET & EXPORT                                     -->
+    <!-- =================================================================== -->
+    <section id="section-g" class="silk-card rounded-2xl p-6 sm:p-8 scroll-mt-28 border-2 border-silk-gold/40">
+      <div class="border-b border-silk-border pb-4 mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-silk-burgundy">Section G • Consolidation</span>
+        <h2 class="font-serif text-2xl font-bold text-silk-indigo mt-0.5">Exit Ticket &amp; Summary Report</h2>
+        <p class="text-sm text-silk-muted mt-1">Complete your final reflection below, then copy your complete worksheet summary to submit to your teacher.</p>
+      </div>
+
+      <!-- Interactive Fill-in-the-Blanks Template -->
+      <div class="bg-silk-cream rounded-2xl p-5 sm:p-7 border border-silk-border text-base sm:text-lg leading-loose text-silk-ink font-serif">
+        <span>“One answer I can now justify is </span>
+        <input type="text" id="exit-answer" oninput="updateProgress()" placeholder="e.g., Q3 is TRUE" class="font-sans text-sm px-3 py-1 rounded-lg border border-silk-gold bg-white text-silk-indigo font-medium focus:outline-none focus:ring-2 focus:ring-silk-burgundy w-48 sm:w-60 my-1">
+        <span>. My evidence is </span>
+        <input type="text" id="exit-evidence" oninput="updateProgress()" placeholder="e.g., paragraph 2 states..." class="font-sans text-sm px-3 py-1 rounded-lg border border-silk-gold bg-white text-silk-indigo font-medium focus:outline-none focus:ring-2 focus:ring-silk-burgundy w-56 sm:w-72 my-1">
+        <span>. A word I reused in speaking is </span>
+        <input type="text" id="exit-word" oninput="updateProgress()" placeholder="e.g., commodity" class="font-sans text-sm px-3 py-1 rounded-lg border border-silk-gold bg-white text-silk-indigo font-medium focus:outline-none focus:ring-2 focus:ring-silk-burgundy w-40 sm:w-48 my-1">
+        <span>; I used it to mean </span>
+        <input type="text" id="exit-meaning" oninput="updateProgress()" placeholder="e.g., a valuable traded good" class="font-sans text-sm px-3 py-1 rounded-lg border border-silk-gold bg-white text-silk-indigo font-medium focus:outline-none focus:ring-2 focus:ring-silk-burgundy w-52 sm:w-64 my-1">
+        <span>.”</span>
+      </div>
+
+      <!-- Export & Copy Controls -->
+      <div class="mt-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <button type="button" onclick="generateAndCopyReport()" class="px-6 py-3 rounded-xl bg-silk-burgundy hover:bg-silk-burgundyLight text-white font-semibold text-sm shadow-md transition flex items-center gap-2 cursor-pointer">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"></path></svg>
+            Copy Summary Report
+          </button>
+          <button type="button" onclick="togglePreviewReport()" class="px-4 py-3 rounded-xl bg-silk-sand hover:bg-silk-border text-silk-ink font-semibold text-sm transition cursor-pointer">
+            Preview Report
+          </button>
+        </div>
+
+        <div id="copy-toast" class="hidden px-4 py-2 rounded-xl bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold fade-in">
+          ✓ Summary copied to clipboard! Ready to paste for your teacher.
+        </div>
+      </div>
+
+      <!-- Collapsible Summary Preview -->
+      <div id="report-preview-box" class="hidden mt-5 fade-in">
+        <label for="report-textarea" class="block text-xs font-bold uppercase tracking-wider text-silk-muted mb-2">Compiled Worksheet Summary:</label>
+        <textarea id="report-textarea" rows="12" readonly class="w-full rounded-xl border border-silk-border bg-silk-cream p-4 font-mono text-xs text-silk-ink focus:outline-none"></textarea>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="max-w-5xl mx-auto px-4 sm:px-6 mt-12 text-center text-xs text-silk-muted">
+    <p>IELTS Academic Reading &amp; Speaking Interactive Worksheet • Lesson 1 — The Story of Silk</p>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT LOGIC                                                      -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 1. DATA DEFINITIONS
+    // -----------------------------------------------------------------------
+    const matchingItems = [
+      { id: 'cocoon', word: 'cocoon', correct: 'b' },
+      { id: 'reel', word: 'reel', correct: 'c' },
+      { id: 'entitled', word: 'entitled', correct: 'd' },
+      { id: 'commodity', word: 'commodity', correct: 'e' },
+      { id: 'merchant', word: 'merchant', correct: 'a' }
+    ];
+
+    const matchingOptions = [
+      { value: 'a', label: 'a. a person who buys or sells goods' },
+      { value: 'b', label: 'b. a protected covering made by a silkworm' },
+      { value: 'c', label: 'c. a device used to wind or draw thread' },
+      { value: 'd', label: 'd. having the right to do or receive something' },
+      { value: 'e', label: 'e. a product that can be traded' }
+    ];
+
+    const passageStages = [
+      { num: 1, label: 'Discovery and early production', placeholder: 'e.g., Ancient origins of Chinese silk' },
+      { num: 2, label: 'Silk in Chinese society', placeholder: 'e.g., Silk as a royal status symbol' },
+      { num: 3, label: 'Silk Road', placeholder: 'e.g., Expansion of overland trade routes' },
+      { num: 4, label: 'Spread to Europe', placeholder: 'e.g., Arrival of silk weaving in Europe' },
+      { num: 5, label: 'Modern industry', placeholder: 'e.g., Synthetic fibres and modern revival' }
+    ];
+
+    const vocabQuestions = [
+      {
+        id: 'q1',
+        quote: '“Silk <span class="underline decoration-silk-gold decoration-2 font-semibold text-silk-burgundy">cultivation</span> has existed in China for several millennia.”',
+        question: 'What does <em>cultivation</em> mean here?',
+        hasToggle: false,
+        modelAnswer: '<strong>Meaning:</strong> Raising silkworms and producing silk.<br><strong>Clue:</strong> "existed in China for several millennia" connects silk to an agricultural/craft practice developed over thousands of years.'
+      },
+      {
+        id: 'q2',
+        quote: 'Silk “grew into a symbol of <span class="underline decoration-silk-gold decoration-2 font-semibold text-silk-burgundy">status</span>.”',
+        question: 'What does <em>status</em> mean in this context?',
+        hasToggle: false,
+        modelAnswer: '<strong>Meaning:</strong> High social rank, prestige, or wealth.<br><strong>Clue:</strong> "symbol of..." and restrictions on who was entitled to wear silk show it marked social hierarchy.'
+      },
+      {
+        id: 'q3',
+        quote: 'The route was “<span class="underline decoration-silk-gold decoration-2 font-semibold text-silk-burgundy">lucrative</span>.”',
+        question: 'Does that suggest it made a profit or caused a loss? What clue supports your answer?',
+        hasToggle: true,
+        modelAnswer: '<strong>Answer:</strong> Made a profit (highly profitable).<br><strong>Clue:</strong> Merchants risked long, dangerous journeys across Asia and Europe because high demand brought huge financial rewards.'
+      },
+      {
+        id: 'q4',
+        quote: 'Goods were handled by “<span class="underline decoration-silk-gold decoration-2 font-semibold text-silk-burgundy">middlemen</span>.”',
+        question: 'What role did they play in the trade?',
+        hasToggle: false,
+        modelAnswer: '<strong>Meaning:</strong> Intermediary traders/merchants who bought goods from producers (or earlier traders) and resold them along segments of the route, raising prices.'
+      },
+      {
+        id: 'q5',
+        quote: 'Silk weaving was a “strict imperial <span class="underline decoration-silk-gold decoration-2 font-semibold text-silk-burgundy">monopoly</span>.”',
+        question: 'Who controlled the activity, and what does <em>monopoly</em> imply?',
+        hasToggle: false,
+        modelAnswer: '<strong>Controller:</strong> The emperor / imperial government.<br><strong>Implication:</strong> Exclusive control—no private individuals or foreign states were legally permitted to produce or share the secret.'
+      },
+      {
+        id: 'q6',
+        quote: 'The European industry was “<span class="underline decoration-silk-gold decoration-2 font-semibold text-silk-burgundy">stifled</span>” by war and interrupted supplies.',
+        question: 'What happened to its growth?',
+        hasToggle: false,
+        modelAnswer: '<strong>Meaning:</strong> Its growth was suppressed, slowed down, or stopped.<br><strong>Clue:</strong> Negative causes ("war and interrupted supplies") prevented the industry from developing.'
+      }
+    ];
+
+    const collocationsData = [
+      { id: 'col1', prefix: 'silk', chips: ['thread', 'weaving', 'industry'] },
+      { id: 'col2', prefix: 'trade', chips: ['route', 'network', 'monopoly'] },
+      { id: 'col3', prefix: 'raw', chips: ['material', 'silk'] },
+      { id: 'col4', prefix: 'diplomatic', chips: ['gift', 'relations'] },
+      { id: 'col5', prefix: 'production', chips: ['process', 'methods', 'secret'] }
+    ];
+
+    const targetWords = [
+      'commodity', 'trade route', 'monopoly', 'raw material', 'status', 'production', 'export'
+    ];
+
+    const discussionPrompts = [
+      {
+        id: 'disc1',
+        question: 'Why do some products become symbols of wealth or status?',
+        starters: [
+          'One reason may be that scarcity and high production costs limit access to elite groups…',
+          'The passage illustrates this through ancient China, where only royalty were entitled to wear silk…'
+        ]
+      },
+      {
+        id: 'disc2',
+        question: 'How can trade routes influence the societies they connect?',
+        starters: [
+          'Trade can lead to not only economic prosperity, but also the exchange of technologies and ideas…',
+          'In the case of silk, the overland network linked East and West and shaped diplomatic relations…'
+        ]
+      },
+      {
+        id: 'disc3',
+        question: 'What factors can cause a traditional industry to decline?',
+        starters: [
+          'A key factor is technological innovation, such as cheaper synthetic alternatives replacing natural fibres…',
+          'This may happen when geopolitical conflicts interrupt supply chains or consumer tastes shift…'
+        ]
+      },
+      {
+        id: 'disc4',
+        question: 'Should governments protect traditional industries? Why or why not?',
+        starters: [
+          'I would argue that targeted state support helps preserve cultural heritage and rural craftsmanship…',
+          'A possible drawback is that strict protectionism or monopolies can reduce efficiency and competitiveness…'
+        ]
+      }
+    ];
+
+    // State trackers
+    let sectionAChecked = false;
+    let selectedTargetWords = new Set();
+
+    // -----------------------------------------------------------------------
+    // 2. INITIALIZATION & RENDERING
+    // -----------------------------------------------------------------------
+    function initApp() {
+      renderSectionA();
+      renderSectionB();
+      renderSectionE();
+      renderSectionF();
+      updateProgress();
+    }
+
+    // Render Section A: Matching
+    function renderSectionA() {
+      const container = document.getElementById('matching-container');
+      container.innerHTML = matchingItems.map((item, idx) => `
+        <div id="match-row-${item.id}" class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 p-3.5 rounded-xl bg-silk-cream border border-silk-border transition">
+          <div class="flex items-center gap-3">
+            <span class="w-6 h-6 rounded-full bg-silk-indigo text-white text-xs font-bold flex items-center justify-center">${idx + 1}</span>
+            <span class="font-bold text-base text-silk-indigo">${item.word}</span>
+          </div>
+          <div class="flex items-center gap-2 sm:w-3/5">
+            <select id="select-${item.id}" onchange="clearMatchHighlight('${item.id}'); updateProgress();" class="w-full rounded-xl border border-silk-border bg-white px-3.5 py-2 text-sm text-silk-ink focus:outline-none focus:ring-2 focus:ring-silk-gold cursor-pointer">
+              <option value="">-- Select matching meaning --</option>
+              ${matchingOptions.map(opt => `<option value="${opt.value}">${opt.label}</option>`).join('')}
+            </select>
+            <span id="icon-${item.id}" class="w-6 text-center font-bold text-sm"></span>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function clearMatchHighlight(id) {
+      const row = document.getElementById(`match-row-${id}`);
+      const icon = document.getElementById(`icon-${id}`);
+      row.classList.remove('border-emerald-400', 'bg-emerald-50/70', 'border-rose-400', 'bg-rose-50/70');
+      row.classList.add('border-silk-border', 'bg-silk-cream');
+      icon.textContent = '';
+    }
+
+    function checkSectionA() {
+      let score = 0;
+      let allSelected = true;
+
+      matchingItems.forEach(item => {
+        const val = document.getElementById(`select-${item.id}`).value;
+        const row = document.getElementById(`match-row-${item.id}`);
+        const icon = document.getElementById(`icon-${item.id}`);
+
+        row.classList.remove('border-silk-border', 'bg-silk-cream', 'border-emerald-400', 'bg-emerald-50/70', 'border-rose-400', 'bg-rose-50/70');
+
+        if (!val) {
+          allSelected = false;
+          row.classList.add('border-amber-300', 'bg-amber-50/60');
+          icon.innerHTML = '<span class="text-amber-600">?</span>';
+        } else if (val === item.correct) {
+          score++;
+          row.classList.add('border-emerald-400', 'bg-emerald-50/70');
+          icon.innerHTML = '<span class="text-emerald-600">✓</span>';
+        } else {
+          row.classList.add('border-rose-400', 'bg-rose-50/70');
+          icon.innerHTML = '<span class="text-rose-600">✗</span>';
+        }
+      });
+
+      const fb = document.getElementById('sec-a-feedback');
+      const badge = document.getElementById('sec-a-badge');
+      fb.classList.remove('hidden', 'bg-emerald-50', 'text-emerald-800', 'border-emerald-200', 'bg-amber-50', 'text-amber-800', 'border-amber-200');
+      fb.classList.add('border', 'fade-in');
+
+      if (score === matchingItems.length) {
+        fb.classList.add('bg-emerald-50', 'text-emerald-800', 'border-emerald-200');
+        fb.innerHTML = `🎉 <strong>Excellent! 5 / 5 correct.</strong> You have mastered the key pre-reading vocabulary.`;
+        badge.className = 'self-start sm:self-auto px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800';
+        badge.textContent = '5 / 5 Completed';
+      } else {
+        fb.classList.add('bg-amber-50', 'text-amber-800', 'border-amber-200');
+        fb.innerHTML = `You scored <strong>${score} / 5</strong>. ${!allSelected ? 'Please select an option for every word.' : 'Review the highlighted items and try again!'}`;
+        badge.className = 'self-start sm:self-auto px-3 py-1 rounded-full text-xs font-bold bg-amber-100 text-amber-800';
+        badge.textContent = `${score} / 5 Correct`;
+      }
+
+      sectionAChecked = true;
+      updateProgress();
+    }
+
+    function resetSectionA() {
+      matchingItems.forEach(item => {
+        document.getElementById(`select-${item.id}`).value = '';
+        clearMatchHighlight(item.id);
+      });
+      document.getElementById('sec-a-feedback').classList.add('hidden');
+      const badge = document.getElementById('sec-a-badge');
+      badge.className = 'self-start sm:self-auto px-3 py-1 rounded-full text-xs font-semibold bg-silk-sand text-silk-muted';
+      badge.textContent = 'Not Checked';
+      sectionAChecked = false;
+      updateProgress();
+    }
+
+    // Render Section B: Headings
+    function renderSectionB() {
+      const container = document.getElementById('headings-container');
+      container.innerHTML = passageStages.map(stage => `
+        <div class="p-4 rounded-xl bg-silk-cream border border-silk-border">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
+            <label for="heading-${stage.num}" class="text-sm font-bold text-silk-indigo">
+              <span class="inline-block w-6 h-6 text-center leading-6 rounded-md bg-silk-burgundy text-white text-xs mr-1.5">${stage.num}</span>
+              ${stage.label}
+            </label>
+            <span id="wc-${stage.num}" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-white border border-silk-border text-silk-muted self-start sm:self-auto">
+              0 words (target: 3–6)
+            </span>
+          </div>
+          <input type="text" id="heading-${stage.num}" oninput="countHeadingWords(${stage.num}); updateProgress();" placeholder="${stage.placeholder}" class="w-full rounded-xl border border-silk-border bg-white px-3.5 py-2.5 text-sm text-silk-ink focus:outline-none focus:ring-2 focus:ring-silk-gold transition">
+        </div>
+      `).join('');
+    }
+
+    function countHeadingWords(num) {
+      const input = document.getElementById(`heading-${num}`);
+      const badge = document.getElementById(`wc-${num}`);
+      const words = input.value.trim().split(/\s+/).filter(w => w.length > 0);
+      const count = words.length;
+
+      badge.className = 'text-xs font-semibold px-2.5 py-0.5 rounded-full border self-start sm:self-auto transition';
+      if (count === 0) {
+        badge.classList.add('bg-white', 'border-silk-border', 'text-silk-muted');
+        badge.textContent = '0 words (target: 3–6)';
+      } else if (count >= 3 && count <= 6) {
+        badge.classList.add('bg-emerald-50', 'border-emerald-300', 'text-emerald-700');
+        badge.textContent = `✓ ${count} words (ideal)`;
+      } else {
+        badge.classList.add('bg-amber-50', 'border-amber-300', 'text-amber-700');
+        badge.textContent = `⚠ ${count} ${count === 1 ? 'word' : 'words'} (aim for 3–6)`;
+      }
+    }
+
+    function toggleSampleHeadings() {
+      const box = document.getElementById('sample-headings-box');
+      const btn = document.getElementById('toggle-samples-btn');
+      const isHidden = box.classList.contains('hidden');
+      box.classList.toggle('hidden');
+      btn.textContent = isHidden ? 'Hide Sample Headings' : 'Show Sample Headings';
+    }
+
+    // 2-Minute Skim Timer Logic
+    let skimSeconds = 120;
+    let skimInterval = null;
+
+    function toggleSkimTimer() {
+      const btn = document.getElementById('skim-start-btn');
+      if (skimInterval) {
+        clearInterval(skimInterval);
+        skimInterval = null;
+        btn.textContent = 'Resume';
+        btn.classList.replace('bg-amber-600', 'bg-silk-indigo');
+      } else {
+        if (skimSeconds <= 0) skimSeconds = 120;
+        btn.textContent = 'Pause';
+        btn.classList.replace('bg-silk-indigo', 'bg-amber-600');
+        skimInterval = setInterval(() => {
+          skimSeconds--;
+          updateSkimDisplay();
+          if (skimSeconds <= 0) {
+            clearInterval(skimInterval);
+            skimInterval = null;
+            btn.textContent = 'Done';
+            btn.classList.replace('bg-amber-600', 'bg-emerald-700');
+          }
+        }, 1000);
+      }
+    }
+
+    function resetSkimTimer() {
+      clearInterval(skimInterval);
+      skimInterval = null;
+      skimSeconds = 120;
+      updateSkimDisplay();
+      const btn = document.getElementById('skim-start-btn');
+      btn.textContent = 'Start';
+      btn.className = 'px-3 py-2 rounded-xl bg-silk-indigo hover:bg-silk-indigoLight text-white text-xs font-semibold transition cursor-pointer';
+    }
+
+    function updateSkimDisplay() {
+      const mins = String(Math.floor(skimSeconds / 60)).padStart(2, '0');
+      const secs = String(skimSeconds % 60).padStart(2, '0');
+      const display = document.getElementById('skim-timer-display');
+      display.textContent = `${mins}:${secs}`;
+      display.className = skimSeconds <= 15 && skimSeconds > 0
+        ? 'text-2xl font-mono font-bold text-rose-600 animate-pulse'
+        : skimSeconds === 0
+        ? 'text-2xl font-mono font-bold text-emerald-700'
+        : 'text-2xl font-mono font-bold text-silk-indigo';
+    }
+
+    // Render Section E: Vocabulary Detective & Collocations
+    function renderSectionE() {
+      const container = document.getElementById('vocab-detective-container');
+      container.innerHTML = vocabQuestions.map((q, idx) => `
+        <div class="p-5 rounded-2xl bg-silk-cream/70 border border-silk-border flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between gap-2 mb-2">
+              <span class="text-xs font-bold px-2.5 py-0.5 rounded-full bg-silk-indigo text-white">Clue #${idx + 1}</span>
+            </div>
+            <blockquote class="font-serif text-base text-silk-ink bg-white p-3 rounded-xl border border-silk-border mb-3">
+              ${q.quote}
+            </blockquote>
+            <p class="text-xs font-semibold text-silk-indigo mb-2.5">${q.question}</p>
+
+            ${q.hasToggle ? `
+              <div class="flex items-center gap-3 mb-2.5">
+                <label class="inline-flex items-center gap-1.5 text-xs font-semibold bg-white px-3 py-1.5 rounded-lg border border-silk-border cursor-pointer">
+                  <input type="radio" name="lucrative-choice" value="Made a profit" onchange="updateProgress()" class="accent-silk-burgundy">
+                  <span>Made a profit</span>
+                </label>
+                <label class="inline-flex items-center gap-1.5 text-xs font-semibold bg-white px-3 py-1.5 rounded-lg border border-silk-border cursor-pointer">
+                  <input type="radio" name="lucrative-choice" value="Caused a loss" onchange="updateProgress()" class="accent-silk-burgundy">
+                  <span>Caused a loss</span>
+                </label>
+              </div>
+            ` : ''}
+
+            <textarea id="vocab-ans-${q.id}" rows="2" oninput="updateProgress()" placeholder="Write your inferred meaning & text clue..." class="w-full rounded-xl border border-silk-border bg-white p-2.5 text-xs text-silk-ink focus:outline-none focus:ring-2 focus:ring-silk-gold"></textarea>
+          </div>
+
+          <div class="mt-3">
+            <button type="button" onclick="toggleModelAnswer('${q.id}')" id="btn-model-${q.id}" class="text-xs font-semibold text-silk-burgundy hover:text-silk-indigo underline underline-offset-2 cursor-pointer">
+              Reveal Model Answer
+            </button>
+            <div id="model-${q.id}" class="hidden mt-2.5 p-3 rounded-xl bg-silk-goldLight/70 border border-silk-gold/40 text-xs text-silk-ink leading-relaxed fade-in">
+              ${q.modelAnswer}
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      // Render Collocations
+      const colContainer = document.getElementById('collocations-container');
+      colContainer.innerHTML = collocationsData.map(col => `
+        <div class="bg-white p-3.5 rounded-xl border border-silk-border">
+          <div class="flex items-center gap-1.5 mb-2">
+            <span class="font-bold text-sm text-silk-burgundy">${col.prefix}</span>
+            <input type="text" id="input-${col.id}" oninput="updateProgress()" placeholder="________" class="w-full border-b-2 border-silk-gold bg-silk-cream/50 px-2 py-1 text-sm font-medium text-silk-indigo focus:outline-none focus:bg-white rounded-t">
+          </div>
+          <div class="flex flex-wrap gap-1">
+            ${col.chips.map(chip => `
+              <button type="button" onclick="fillCollocation('${col.id}', '${chip}')" class="text-[11px] px-2 py-0.5 rounded-md bg-silk-sand hover:bg-silk-goldLight text-silk-muted hover:text-silk-burgundy transition cursor-pointer">
+                + ${chip}
+              </button>
+            `).join('')}
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleModelAnswer(id) {
+      const box = document.getElementById(`model-${id}`);
+      const btn = document.getElementById(`btn-model-${id}`);
+      const isHidden = box.classList.contains('hidden');
+      box.classList.toggle('hidden');
+      btn.textContent = isHidden ? 'Hide Model Answer' : 'Reveal Model Answer';
+    }
+
+    function fillCollocation(id, word) {
+      const input = document.getElementById(`input-${id}`);
+      input.value = word;
+      updateProgress();
+    }
+
+    // Render Section F: Speaking Bridge
+    function renderSectionF() {
+      const wordsContainer = document.getElementById('target-words-list');
+      wordsContainer.innerHTML = targetWords.map(word => `
+        <button type="button" onclick="toggleTargetWord('${word}', this)" class="px-3.5 py-1.5 rounded-full text-xs font-semibold border border-silk-border bg-white text-silk-indigo hover:border-silk-gold transition cursor-pointer">
+          + ${word}
+        </button>
+      `).join('');
+
+      const discContainer = document.getElementById('discussion-cards-container');
+      discContainer.innerHTML = discussionPrompts.map((item, idx) => `
+        <div class="p-4 rounded-xl bg-silk-cream border border-silk-border flex flex-col justify-between">
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-silk-burgundy">Part 3 Question ${idx + 1}</span>
+            <p class="font-semibold text-sm text-silk-indigo mt-1 mb-3">${item.question}</p>
+          </div>
+          <div>
+            <button type="button" onclick="toggleSentenceSupport('${item.id}')" class="text-xs font-semibold px-3 py-1.5 rounded-lg bg-white hover:bg-silk-goldLight text-silk-indigo border border-silk-border transition cursor-pointer">
+              Sentence Support
+            </button>
+            <div id="support-${item.id}" class="hidden mt-2.5 p-3 rounded-lg bg-white border border-silk-gold/40 text-xs text-silk-muted space-y-1.5 fade-in">
+              ${item.starters.map(s => `<p class="italic text-silk-ink">“${s}”</p>`).join('')}
+            </div>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    function toggleTargetWord(word, btn) {
+      if (selectedTargetWords.has(word)) {
+        selectedTargetWords.delete(word);
+        btn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold border border-silk-border bg-white text-silk-indigo hover:border-silk-gold transition cursor-pointer';
+        btn.textContent = `+ ${word}`;
+      } else {
+        selectedTargetWords.add(word);
+        btn.className = 'px-3.5 py-1.5 rounded-full text-xs font-semibold border border-silk-burgundy bg-silk-burgundy text-white shadow-sm transition cursor-pointer';
+        btn.textContent = `✓ ${word}`;
+      }
+
+      const counter = document.getElementById('target-word-counter');
+      const count = selectedTargetWords.size;
+      counter.textContent = `${count} / 3 Target Words Selected`;
+      counter.className = count >= 3
+        ? 'inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800'
+        : 'inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-silk-sand text-silk-muted';
+
+      updateProgress();
+    }
+
+    function toggleSentenceSupport(id) {
+      document.getElementById(`support-${id}`).classList.toggle('hidden');
+    }
+
+    // 45-60s Speaking Timer Logic
+    let speakingSeconds = 0;
+    let speakingInterval = null;
+
+    function toggleSpeakingTimer() {
+      const btn = document.getElementById('speaking-start-btn');
+      if (speakingInterval) {
+        clearInterval(speakingInterval);
+        speakingInterval = null;
+        btn.textContent = 'Resume';
+      } else {
+        btn.textContent = 'Pause';
+        speakingInterval = setInterval(() => {
+          speakingSeconds++;
+          updateSpeakingDisplay();
+        }, 1000);
+      }
+    }
+
+    function resetSpeakingTimer() {
+      clearInterval(speakingInterval);
+      speakingInterval = null;
+      speakingSeconds = 0;
+      updateSpeakingDisplay();
+      document.getElementById('speaking-start-btn').textContent = 'Start';
+    }
+
+    function updateSpeakingDisplay() {
+      const mins = String(Math.floor(speakingSeconds / 60)).padStart(2, '0');
+      const secs = String(speakingSeconds % 60).padStart(2, '0');
+      const display = document.getElementById('speaking-timer-display');
+      const label = document.getElementById('speaking-zone-label');
+
+      display.textContent = `${mins}:${secs}`;
+
+      if (speakingSeconds === 0) {
+        display.className = 'text-3xl font-mono font-bold text-white';
+        label.className = 'text-[10px] font-bold uppercase tracking-wider text-silk-goldLight';
+        label.textContent = 'Ready';
+      } else if (speakingSeconds < 45) {
+        display.className = 'text-3xl font-mono font-bold text-amber-300';
+        label.className = 'text-[10px] font-bold uppercase tracking-wider text-amber-300';
+        label.textContent = 'Building (<45s)';
+      } else if (speakingSeconds <= 60) {
+        display.className = 'text-3xl font-mono font-bold text-emerald-300';
+        label.className = 'text-[10px] font-bold uppercase tracking-wider text-emerald-300';
+        label.textContent = '★ Target Zone (45–60s)';
+      } else {
+        display.className = 'text-3xl font-mono font-bold text-rose-300';
+        label.className = 'text-[10px] font-bold uppercase tracking-wider text-rose-300';
+        label.textContent = 'Overtime (>60s)';
+      }
+    }
+
+    // -----------------------------------------------------------------------
+    // 3. PROGRESS TRACKING & EXPORT REPORT
+    // -----------------------------------------------------------------------
+    function updateProgress() {
+      let completedUnits = 0;
+      const totalUnits = 20;
+
+      // Section A: 5 dropdowns
+      matchingItems.forEach(item => {
+        if (document.getElementById(`select-${item.id}`)?.value) completedUnits++;
+      });
+
+      // Section B: 5 headings
+      passageStages.forEach(stage => {
+        if (document.getElementById(`heading-${stage.num}`)?.value.trim().length > 0) completedUnits++;
+      });
+
+      // Section E: 6 vocab questions + collocations
+      vocabQuestions.forEach(q => {
+        if (document.getElementById(`vocab-ans-${q.id}`)?.value.trim().length > 0) completedUnits++;
+      });
+      const filledCols = collocationsData.filter(c => document.getElementById(`input-${c.id}`)?.value.trim().length > 0).length;
+      if (filledCols >= 3) completedUnits++;
+
+      // Section F: Target words + ideas
+      if (selectedTargetWords.size >= 3) completedUnits++;
+      if (document.getElementById('prep-idea-1')?.value.trim().length > 0) completedUnits++;
+
+      // Section G: Exit ticket
+      if (document.getElementById('exit-answer')?.value.trim().length > 0 && document.getElementById('exit-word')?.value.trim().length > 0) {
+        completedUnits++;
+      }
+
+      const pct = Math.min(100, Math.round((completedUnits / totalUnits) * 100));
+      document.getElementById('global-progress-bar').style.width = `${pct}%`;
+      document.getElementById('global-progress-text').textContent = `${pct}% Done`;
+
+      // Update live preview if open
+      if (!document.getElementById('report-preview-box').classList.contains('hidden')) {
+        document.getElementById('report-textarea').value = compileSummaryText();
+      }
+    }
+
+    function compileSummaryText() {
+      const lines = [];
+      lines.push('====================================================');
+      lines.push('LESSON 1 — THE STORY OF SILK (STUDENT WORKSHEET)');
+      lines.push('====================================================\n');
+
+      lines.push('--- SECTION A: PREDICT & CONNECT ---');
+      matchingItems.forEach(item => {
+        const sel = document.getElementById(`select-${item.id}`);
+        const chosenText = sel.selectedIndex > 0 ? sel.options[sel.selectedIndex].text : '(Not answered)';
+        lines.push(`• ${item.word}: ${chosenText}`);
+      });
+
+      lines.push('\n--- SECTION B: MAP THE PASSAGE (HEADINGS) ---');
+      passageStages.forEach(stage => {
+        const val = document.getElementById(`heading-${stage.num}`).value.trim() || '(Blank)';
+        lines.push(`${stage.num}. ${stage.label}: ${val}`);
+      });
+
+      lines.push('\n--- SECTION E: VOCABULARY DETECTIVE ---');
+      vocabQuestions.forEach((q, idx) => {
+        const ans = document.getElementById(`vocab-ans-${q.id}`).value.trim() || '(Blank)';
+        let extra = '';
+        if (q.hasToggle) {
+          const radio = document.querySelector('input[name="lucrative-choice"]:checked');
+          extra = radio ? `[${radio.value}] ` : '';
+        }
+        lines.push(`Q${idx + 1}: ${extra}${ans}`);
+      });
+
+      lines.push('\nCollocations:');
+      collocationsData.forEach(c => {
+        const val = document.getElementById(`input-${c.id}`).value.trim() || '________';
+        lines.push(`• ${c.prefix} ${val}`);
+      });
+      const sentence = document.getElementById('collocation-sentence').value.trim() || '(Blank)';
+      lines.push(`Original Sentence: ${sentence}`);
+
+      lines.push('\n--- SECTION F: SPEAKING BRIDGE ---');
+      lines.push(`Selected Target Words: ${selectedTargetWords.size > 0 ? Array.from(selectedTargetWords).join(', ') : '(None)'}`);
+      lines.push(`Idea 1 & Evidence: ${document.getElementById('prep-idea-1').value.trim() || '(Blank)'}`);
+      lines.push(`Idea 2 & Evidence: ${document.getElementById('prep-idea-2').value.trim() || '(Blank)'}`);
+      lines.push(`Peer Notes — (a) Reason: ${document.getElementById('peer-reason').value.trim() || '(Blank)'}`);
+      lines.push(`Peer Notes — (b) Example: ${document.getElementById('peer-example').value.trim() || '(Blank)'}`);
+      lines.push(`Peer Notes — (c) Vocabulary: ${document.getElementById('peer-vocab').value.trim() || '(Blank)'}`);
+
+      lines.push('\n--- SECTION G: EXIT TICKET ---');
+      const exAns = document.getElementById('exit-answer').value.trim() || '____';
+      const exEv = document.getElementById('exit-evidence').value.trim() || '____';
+      const exWord = document.getElementById('exit-word').value.trim() || '____';
+      const exMean = document.getElementById('exit-meaning').value.trim() || '____';
+      lines.push(`“One answer I can now justify is ${exAns}. My evidence is ${exEv}. A word I reused in speaking is ${exWord}; I used it to mean ${exMean}.”`);
+
+      return lines.join('\n');
+    }
+
+    function togglePreviewReport() {
+      const box = document.getElementById('report-preview-box');
+      const textarea = document.getElementById('report-textarea');
+      textarea.value = compileSummaryText();
+      box.classList.toggle('hidden');
+    }
+
+    function generateAndCopyReport() {
+      const text = compileSummaryText();
+      const box = document.getElementById('report-preview-box');
+      const textarea = document.getElementById('report-textarea');
+
+      textarea.value = text;
+      box.classList.remove('hidden');
+      textarea.select();
+      textarea.setSelectionRange(0, 99999);
+
+      try {
+        document.execCommand('copy');
+        const toast = document.getElementById('copy-toast');
+        toast.classList.remove('hidden');
+        setTimeout(() => toast.classList.add('hidden'), 4000);
+      } catch (err) {
+        // Fallback if copy command blocked
+        console.warn('Copy fallback:', err);
+      }
+    }
+
+    // Boot application
+    window.addEventListener('DOMContentLoaded', initApp);
+  </script>
+</body>
+</html>
